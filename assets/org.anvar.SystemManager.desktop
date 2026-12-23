@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=System Manager
+Name[uz]=Tizim Boşqaruvçisi
+Name[ru]=Системный монитор
+Comment=System-level Linux resource, process, storage and network monitor
+Exec=/usr/bin/system_manager
+Icon=org.anvar.SystemManager
+Terminal=false
+Categories=System;Monitor;Utility;
+StartupNotify=true
+StartupWMClass=org.anvar.SystemManager

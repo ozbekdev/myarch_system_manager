@@ -1,0 +1,193 @@
+window {
+    background-color: #f1f5f9;
+    color: #0f172a;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 15px;
+}
+
+headerbar {
+    background-color: #ffffff;
+    border-bottom: 1px solid #cbd5e1;
+    padding: 6px 12px;
+}
+
+headerbar .title {
+    font-size: 18px;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+headerbar .subtitle {
+    font-size: 13px;
+    color: #475569;
+}
+
+stackswitcher button {
+    font-size: 15px;
+    font-weight: 600;
+    padding: 8px 18px;
+}
+
+button, entry, dropdown {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 15px;
+}
+
+.card {
+    background-color: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 14px;
+    padding: 14px 16px;
+}
+
+.card-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: #475569;
+    letter-spacing: 0.6px;
+}
+
+.metric-big {
+    font-size: 34px;
+    font-weight: 800;
+    color: #0f172a;
+    font-variant-numeric: tabular-nums;
+}
+
+.metric-sub {
+    font-size: 15px;
+    color: #334155;
+    font-variant-numeric: tabular-nums;
+}
+
+.mono {
+    font-family: "Space Grotesk", monospace;
+    font-variant-numeric: tabular-nums;
+}
+
+progressbar trough {
+    min-height: 12px;
+    border-radius: 6px;
+    background-color: #e2e8f0;
+}
+
+progressbar progress {
+    min-height: 12px;
+    border-radius: 6px;
+    background-color: #2563eb;
+}
+
+.bar-mem progress {
+    background-color: #9333ea;
+}
+
+.bar-disk progress {
+    background-color: #059669;
+}
+
+.bar-warn progress {
+    background-color: #d97706;
+}
+
+.bar-crit progress {
+    background-color: #dc2626;
+}
+
+.core-box {
+    background-color: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    padding: 8px 12px;
+    min-width: 120px;
+}
+
+.core-label {
+    font-size: 15px;
+    font-weight: 600;
+    color: #0f172a;
+    font-variant-numeric: tabular-nums;
+}
+
+.proc-header {
+    background-color: #f1f5f9;
+    border-bottom: 1px solid #cbd5e1;
+    padding: 12px 14px;
+    font-weight: 700;
+    font-size: 14px;
+    color: #334155;
+}
+
+.proc-list {
+    background-color: #ffffff;
+    font-size: 15px;
+}
+
+.proc-list row {
+    padding: 10px 14px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.proc-list row:selected {
+    background-color: #dbeafe;
+}
+
+button.destructive-action {
+    background-color: #dc2626;
+    color: #ffffff;
+    font-weight: 600;
+    padding: 8px 16px;
+}
+
+button.warning-action {
+    background-color: #d97706;
+    color: #ffffff;
+    font-weight: 600;
+    padding: 8px 16px;
+}
+
+button.primary-action {
+    background-color: #2563eb;
+    color: #ffffff;
+    font-weight: 700;
+    padding: 10px 18px;
+}
+
+button.fingerprint-action {
+    background-color: #0f766e;
+    color: #ffffff;
+    font-weight: 600;
+    padding: 10px 18px;
+}
+
+.auth-card {
+    padding: 28px;
+    border-radius: 16px;
+}
+
+.auth-title {
+    font-size: 26px;
+    font-weight: 800;
+    color: #0f172a;
+}
+
+.auth-error {
+    font-size: 14px;
+    font-weight: 600;
+    color: #dc2626;
+}
+
+button.tree-toggle {
+    min-width: 30px;
+    min-height: 26px;
+    padding: 2px 8px;
+    font-weight: 700;
+    background-color: #e2e8f0;
+    color: #0f172a;
+    border-radius: 6px;
+}
+
+.ri-icon {
+    font-family: "remixicon";
+    font-size: 17px;
+    font-weight: normal;
+}

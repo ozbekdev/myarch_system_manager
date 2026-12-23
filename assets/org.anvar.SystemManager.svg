@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1e2430"/>
+      <stop offset="100%" stop-color="#11151d"/>
+    </linearGradient>
+    <linearGradient id="pulseGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="50%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0.0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded app tile -->
+  <rect x="16" y="16" width="224" height="224" rx="52" fill="url(#bg)" stroke="#334155" stroke-width="4"/>
+
+  <!-- Subtle grid lines -->
+  <g stroke="#293244" stroke-width="2">
+    <line x1="48" y1="88" x2="208" y2="88"/>
+    <line x1="48" y1="128" x2="208" y2="128"/>
+    <line x1="48" y1="168" x2="208" y2="168"/>
+  </g>
+
+  <!-- Area fill under waveform -->
+  <path d="M 42 146 L 76 146 L 94 102 L 116 172 L 142 74 L 166 154 L 184 128 L 214 128 L 214 184 L 42 184 Z"
+        fill="url(#glow)"/>
+
+  <!-- Activity pulse waveform -->
+  <path d="M 42 146 L 76 146 L 94 102 L 116 172 L 142 74 L 166 154 L 184 128 L 214 128"
+        fill="none" stroke="url(#pulseGrad)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Live indicator dot -->
+  <circle cx="204" cy="56" r="10" fill="#10b981"/>
+</svg>
